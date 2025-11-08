@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+*.log
+
+# Virtual environments
+.venv/
+.venv*/
+venv/
+ENV/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.code-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Project outputs
+real_time_emotion_recognition/logs/
+real_time_emotion_recognition/shots/
+real_time_emotion_recognition/exports/
+
+# Streamlit cache
+.streamlit/
+
+# Test / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local tooling
+*.bak
+*.tmp
+~$*

@@ -1,0 +1,27 @@
+# Core dependencies
+opencv-python>=4.8.0
+numpy>=1.24.0
+scipy>=1.10.0
+
+# Emotion detection backends
+fer>=22.4.0
+tensorflow>=2.13.0  # Required by FER
+deepface>=0.0.79  # Optional backend
+
+# UI
+streamlit>=1.28.0
+pandas>=2.0.0
+Pillow>=10.0.0
+
+# Configuration
+PyYAML>=6.0
+
+# Testing
+pytest>=7.4.0
+pytest-cov>=4.1.0
+
+# Code quality
+black>=23.0.0
+isort>=5.12.0
+flake8>=6.0.0
+pre-commit>=3.3.0
